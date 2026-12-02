@@ -1,5 +1,9 @@
 # 排球入門：一起讓球不落地！
 
+> **目前版本：全畫面風格（2026-12-02）**：當前版本採 `jojo-sc-full-frame-v2` 與 `random-cast-v1`，人物、球具、文字、場景與圖解都依同一畫法處理。每張重新設計不同原創角色。
+>
+> [V2 HTML](../html/001-volleyball-basics-v2.html) · [V2 PNG](../png/001-volleyball-basics-v2.png) · [本次提示與檢查紀錄](process/sports-series-v2.md)。此資料夾僅保留目前選定的最新版。
+
 適合對象：沒有排球基礎的讀者。  
 介紹範圍：室內六人制排球。  
 學習目標：看懂球員如何合作回擊、怎麼得分，以及一場比賽怎麼決定勝負。
@@ -55,7 +59,7 @@
 
 ## 視覺對應｜純靜態 HTML
 
-採直式 A4，以暖紙白底、深藍框線、作品編號、橘色重點與箭頭統一版面；用 CSS 與簡單圖形呈現知識，所有內容直接可見，不要求美化插畫、角色立繪或互動效果。現有 HTML 保留作已檢查的知識布局參考。
+新版採直式 A4，以紙白底、深墨粗邊、紫色硬陰影、金色重點、斜切標題與墨邊箭頭統一版面；用 CSS 與簡單圖形呈現知識，所有內容直接可見，不要求美化插畫、角色立繪或互動效果。現有 HTML 保留作已檢查的知識布局參考。
 
 | 要讓讀者理解的事 | HTML 圖解表現 |
 | --- | --- |
@@ -69,14 +73,11 @@
 
 PNG 將相同內容與閱讀順序轉為《JoJo 的奇妙冒險》動畫風插畫。由 AI 設計的原創主角參與接球，兩名可區分的隊友分別舉球與攻擊，穿適合排球的運動服。人物五官、線條、排線、陰影及球場背景採同一套畫法；三次擊球由不同隊友完成，分格表示不同時間點。擊球角色與球網的關係應清楚，避免非擊球手看似抓網。
 
-## 製作設定與查核紀錄
+## 製作設定與知識查核紀錄
 
-- 作品編號：`001`。
-- 既有 PNG 的設定：HTML `static-study-html-v1`；PNG `jojo-sc-anime-v1`；原創主角「澄」`original-guide-v1`。後續新製版本依現行 skill 的 `random-cast-v1` 重新設計人物，不將本段歷史角色設定帶入提示。
-- 正式成果：[HTML 靜態圖解](../html/001-volleyball-basics.html)、[正式 PNG](../png/001-volleyball-basics.png)。
-- 本次正式 PNG 實際輸出 1054 × 1492 px，接近 A4 比例；以 A4 幅面列印約 128 ppi，未達 300 ppi。實際提示詞、角色替換及檢查結果見 [完整製作紀錄](process/sports-series.md)。
-- 舊試作、角色表與 HTML 截圖已依使用者要求清理；當時的用途、原始提示詞及修正經過保留於完整製作紀錄。
+- 作品編號：`001`；HTML `static-manga-html-v2`；PNG `jojo-sc-full-frame-v2`；角色 `random-cast-v1`。
+- 最新成果：[HTML 靜態圖解](../html/001-volleyball-basics-v2.html)、[正式 PNG](../png/001-volleyball-basics-v2.png)。
+- PNG 實際輸出 1055 × 1491 px，接近 A4 比例；約 128 ppi，未達 300 ppi。完整提示、圖片輸入及修正結果見 [製作紀錄](process/sports-series-v2.md)。
 - 資料查核日期：2026-12-01。
 - 規則基準：FIVB 官方網站所列的 [2025–2028 年室內排球規則](https://www.fivb.com/volleyball/the-game/official-volleyball-rules/)。校內或其他賽事若另有局數、分數等規定，依該賽事公告。
 - 已查閱 [FIVB 2026 年特定賽事規則測試公告](https://www.fivb.com/fivb-board-of-administration-approves-rule-tests-for-2026-competitions/)；本篇聚焦基本玩法，不展開換人、二次觸球判讀等進階細節。
-

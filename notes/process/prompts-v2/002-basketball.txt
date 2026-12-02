@@ -1,0 +1,32 @@
+Use case: scientific-educational.
+Create ONE finished beginner sports teaching poster in Traditional Chinese, portrait A4 aspect ratio (width:height 210:297), aiming for 1536 x 2172 pixels. Opaque artwork, clean outer safety margin, sharp readable lettering. A complete coherent illustration, suitable to print as one page.
+STYLE VERSION jojo-sc-full-frame-v2. The requested style is the JoJo's Bizarre Adventure: Stardust Crusaders TELEVISION ANIME applied to the ENTIRE IMAGE, including every ball, net, court, diagram, arrow, heading, numeral and small caption, not just the people. Draw an original sports lesson in this animation's visual language; do not depict canon characters, logos or specific existing compositions.
+Use sculpted facial planes, angular brow/nose/cheek/jaw modeling, expressive eyes, deliberate anatomical construction; thick-to-thin black ink outlines and fine directional hatching; two or three sharply separated cel-shaded values. All surfaces, including sporting equipment, get the SAME planar shadows, crosshatching clusters and crisp highlights. Upper-left gold light, deep violet and slate-blue shadows. Fixed palette anchors: ink #20202C, violet #4F325F, slate blue #42576A, ochre gold #D7A34D and ivory #F5ECDD. Sport-specific base colors remain recognizable under this lighting.
+A ball is a richly INK-DRAWN ROUND OBJECT: bold contour, correct visible seams/panels, curved directional hatch strokes, graphic hard-edged violet shadow and gold reflected light. Never a stock photo, glossy 3D sphere, plain vector icon or featureless dot. Court floors/grass/netting/architecture are also drawn with expressive ink, material hatching and dramatic hard shadows. Background speed strokes and geometric color fields support the actual sport; keep all lesson geometry unobscured.
+Typography is part of the JoJo animation/manga graphic world: oversized angular wedge-cut Traditional Chinese title lettering, subtle forward slant, double ink outlines, flat violet extrusion and gold/ivory faces. The title should feel like an anime chapter eyecatch, not a plain desktop font. Numerals use matching expressive solid-shadow lettering. Caption frames are hand-inked, angular and slightly slanted manga narration boxes, with occasional hatched edges; concise body characters have crisp COMPLETE Traditional Chinese strokes and restrained shadow for readability. Hand-inked gold arrows have black contours and flat offset shadow. Do not paste ordinary infographic cards, UI widgets, chart icons or unrelated neutral-font labels onto anime art.
+Organize top title, clear core lesson illustrations in dramatic diagonal comic panels, and concise lower supporting diagrams. Keep illustration dominant and readable at thumbnail size. Use all exact lesson copy supplied below, break lines naturally, no unrequested words, no Japanese sound-effect lettering, no watermarks. Do not render this English prompt or the style/version label. No fake magazine branding.
+Re-design original adults for this work. Keep identities consistent within this single poster, but no recurring protagonist across the series. Do not borrow a previous image, character sheet, screenshot or hidden visual template. This is a fresh self-contained text-prompt generation. Counts, arrow directions, sports motions and rule boundaries must be pedagogically correct. If people were covered, the remaining lettering, ball, setting and diagram styling must STILL look like the same JoJo anime/manga production.
+
+SUBJECT: FIBA FIVE-PLAYER BASKETBALL.
+Original featured athlete: an adult Black man with deep brown skin, closely cropped copper-tipped high-top hair, broad expressive brows, strong cheekbones and a tall athletic build. Burgundy sleeveless basketball jersey with ivory side panels, matching shorts and gold-trimmed shoes. This character is original and distinct from the volleyball and football casts; do not copy their face, hair or uniform. Use this same athlete in separate teaching moments on this page.
+COMPOSITION AND ACCURACY:
+Top title and discipline line are surrounded by dramatic manga inkwork and a prominently drawn ORANGE BASKETBALL with dark curved seams, sharp purple cel-shadow and warm edge-light. A confident waist-up athlete moves into a correct one-handed dribble; the ball moves between one hand and the floor, no double dribble or carrying.
+An upper compact court diagram has EXACTLY FIVE clearly countable shaded player tokens on each half, ten total, with the per-team label.
+Main teaching area: THREE independent scoring panels left to right. One point: free-throw shooter on court BEHIND the FREE THROW LINE, ball toward hoop. Two points: shooter INSIDE the three-point arc. Three points: shooter BEYOND the three-point arc, both feet distinctly outside with a visible gap and no toe on the line. Each panel includes a small hand-inked top-down half-court inset locating the shooter, an overhead basket/rim symbol, correct line relationship and one readable direction arrow. All insets must look ink-drawn and cel-shaded like the rest of the artwork. Use the corresponding exact scoring label and large 1/2/3. These are three separate examples, not a mandatory play sequence.
+Lower supporting illustrated panel demonstrates dribbling; after the dribble ends, passing or shooting is shown or clearly captioned. Do not show restarting a dribble after stopping. A different-looking teammate may receive a pass.
+Bottom: FOUR small matching hand-inked time plaques, each 10, with the complete four-period sentence. The rule is four quarters of ten minutes, not ten total. Add the tie/overtime sentence and total-score winner sentence. Text is fully legible in angular manga narration frames.
+VERBATIM CHINESE COPY:
+籃球入門
+FIBA 五人制
+每隊 5 人
+投進得幾分？
+罰球 1 分
+兩分區 2 分
+三分線外 3 分
+帶球前進要運球
+停球後，傳球或投籃
+4 節，每節 10 分鐘
+平手再打延長賽
+總分較高者獲勝
+用傳球創造得分機會！
+CRITICAL OUTPUT CANVAS AND LAYOUT: Generate a compact A4 PORTRAIT SHEET at width 1054 x height 1492 pixels (width/height 0.707), not a tall scrolling strip. Use the entire 210:297 rectangle with approximately 15% height for title, 18% for count/intro, 35% for the main three-panel lesson, 25% for lower rules, 7% for closing line. Combine decorative ball with the title. Use side-by-side lower diagrams. Retain all required copy at readable size; no extra rows or prose. The page should be clearly wider relative to height than a webtoon strip.

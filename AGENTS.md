@@ -1,1 +1,1 @@
-製作或修改本專案的筆記、HTML、PNG 或風格設定時，一律使用 [jojo-learning-cards skill](.agents/skills/jojo-learning-cards/SKILL.md)。專案約定見 [AGEND.md](AGEND.md)，詳細畫法、每件作品隨機角色與文字生成流程依 skill 及其參考文件執行。
+製作或修改本專案的筆記、HTML、PNG 或風格設定時，一律使用 [jojo-learning-cards skill](.agents/skills/jojo-learning-cards/SKILL.md)。專案約定見 [AGEND.md](AGEND.md)。人物、球具、文字、數字、場景與圖解都要採一致的 JoJo 全畫面畫法；每件新作品重新設計不同原創角色，依自足文字提示生成。詳細規則、當張草稿編修與版本紀錄依 skill 及其參考文件執行。

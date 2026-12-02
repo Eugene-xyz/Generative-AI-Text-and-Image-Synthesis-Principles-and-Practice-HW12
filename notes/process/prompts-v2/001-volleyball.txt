@@ -1,0 +1,32 @@
+Use case: scientific-educational.
+Create ONE finished beginner sports teaching poster in Traditional Chinese, portrait A4 aspect ratio (width:height 210:297), aiming for 1536 x 2172 pixels. Opaque artwork, clean outer safety margin, sharp readable lettering. A complete coherent illustration, suitable to print as one page.
+STYLE VERSION jojo-sc-full-frame-v2. The requested style is the JoJo's Bizarre Adventure: Stardust Crusaders TELEVISION ANIME applied to the ENTIRE IMAGE, including every ball, net, court, diagram, arrow, heading, numeral and small caption, not just the people. Draw an original sports lesson in this animation's visual language; do not depict canon characters, logos or specific existing compositions.
+Use sculpted facial planes, angular brow/nose/cheek/jaw modeling, expressive eyes, deliberate anatomical construction; thick-to-thin black ink outlines and fine directional hatching; two or three sharply separated cel-shaded values. All surfaces, including sporting equipment, get the SAME planar shadows, crosshatching clusters and crisp highlights. Upper-left gold light, deep violet and slate-blue shadows. Fixed palette anchors: ink #20202C, violet #4F325F, slate blue #42576A, ochre gold #D7A34D and ivory #F5ECDD. Sport-specific base colors remain recognizable under this lighting.
+A ball is a richly INK-DRAWN ROUND OBJECT: bold contour, correct visible seams/panels, curved directional hatch strokes, graphic hard-edged violet shadow and gold reflected light. Never a stock photo, glossy 3D sphere, plain vector icon or featureless dot. Court floors/grass/netting/architecture are also drawn with expressive ink, material hatching and dramatic hard shadows. Background speed strokes and geometric color fields support the actual sport; keep all lesson geometry unobscured.
+Typography is part of the JoJo animation/manga graphic world: oversized angular wedge-cut Traditional Chinese title lettering, subtle forward slant, double ink outlines, flat violet extrusion and gold/ivory faces. The title should feel like an anime chapter eyecatch, not a plain desktop font. Numerals use matching expressive solid-shadow lettering. Caption frames are hand-inked, angular and slightly slanted manga narration boxes, with occasional hatched edges; concise body characters have crisp COMPLETE Traditional Chinese strokes and restrained shadow for readability. Hand-inked gold arrows have black contours and flat offset shadow. Do not paste ordinary infographic cards, UI widgets, chart icons or unrelated neutral-font labels onto anime art.
+Organize top title, clear core lesson illustrations in dramatic diagonal comic panels, and concise lower supporting diagrams. Keep illustration dominant and readable at thumbnail size. Use all exact lesson copy supplied below, break lines naturally, no unrequested words, no Japanese sound-effect lettering, no watermarks. Do not render this English prompt or the style/version label. No fake magazine branding.
+Re-design original adults for this work. Keep identities consistent within this single poster, but no recurring protagonist across the series. Do not borrow a previous image, character sheet, screenshot or hidden visual template. This is a fresh self-contained text-prompt generation. Counts, arrow directions, sports motions and rule boundaries must be pedagogically correct. If people were covered, the remaining lettering, ball, setting and diagram styling must STILL look like the same JoJo anime/manga production.
+
+SUBJECT: INDOOR SIX-PLAYER VOLLEYBALL.
+Original featured athlete: an adult woman with medium olive skin, a compact cobalt-black angular bob, narrow intense brown eyes and a lean powerful athletic build. Ivory short-sleeve jersey with dark teal shoulder panels and small gold trim, teal shorts and burgundy kneepads. Show her making a correct forearm reception. Two visibly distinct adult teammates (one with auburn curls, one with short black hair) demonstrate setting and attacking in later sequential panels. No fixed character name.
+COMPOSITION AND ACCURACY:
+Top: expressive large title and smaller discipline line, with a prominent cel-painted volleyball and a partial ink-drawn gym scene integrated into the title area.
+Below: a compact court illustration with EXACTLY six easily countable ink-shaded player tokens on each side of a dividing net. Tokens are drawn with outlined bodies and hard shadow, not bland UI dots. Put the per-team count label near it.
+Main central visual: three illustrated time-separated panels read LEFT TO RIGHT, forearm reception -> overhead set -> spike, each by a DIFFERENT teammate. A single round ball in each time panel. Receiving arms form a proper forearm platform; setter hands are above forehead; attacker hits with one hand above net height while the OTHER arm bends close to the torso, leaving a visible gap from the net. No hand appears to grab the net. Draw directional arrows between the three panels without crossing labels. The three contact labels correspond one-to-one to the three panels. Indicate scoring with a clear ball landing within the opposing court, inside boundary lines.
+Lower left: small six-position court diagram with a single unambiguous CLOCKWISE route: top-left -> top-center -> top-right -> bottom-right -> bottom-center -> bottom-left -> top-left. The net is the TOP edge. EXACTLY six markers, no seventh. Keep the rotation condition next to it.
+Lower right: large expressive 25 and 15 score numerals with their exact labels; separate the two-point winning margin from the three-set match victory. Do not imply every match has five sets or that play stops at 25 without a two-point lead.
+VERBATIM CHINESE COPY:
+排球入門
+室內六人制
+每隊 6 人
+3 次內回擊，攔網不計
+接球
+舉球
+攻擊
+球落對方場內，得 1 分
+接發球方得分，順時針輪轉
+25 分一局
+第 5 局 15 分
+須領先 2 分
+先贏 3 局獲勝
+一起讓球不落地！
