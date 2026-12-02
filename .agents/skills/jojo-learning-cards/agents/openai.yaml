@@ -1,0 +1,5 @@
+interface:
+  display_name: "JoJo 風學習圖卡"
+  short_description: "以文字規則維持 JoJo 動畫風，每張隨機原創角色，製作入門 A4 圖卡"
+  default_prompt: "使用 $jojo-learning-cards，依文字風格規則將我的主題製成入門 A4 圖卡，依序保存筆記、靜態 HTML 與 PNG；每張新作品隨機設計原創角色，不附既有圖片參考。"
+
